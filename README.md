@@ -168,6 +168,7 @@ Making the store legible to answer engines and shopping agents, not just to Goog
 - **[Agent for Magento](https://agentformagento.com/)** — A chat where you describe what to build, change or fix in your store; a specialized agent clarifies, completes and validates the task in minutes.
 - **[MageWatch](https://magewatch.io/)** — Health monitoring for Magento 2 stores built for agencies: stuck indexers, dead crons, silent order drops. Open-source in-store agent: [magewatch-module-agent](https://github.com/krivtsuna/magewatch-module-agent).
 - **[Byte8 Pulsar](https://byte8.io/products/pulsar)** — Magento-aware monitoring: external synthetic uptime, real-Chromium checkout-flow testing (Luma and Hyvä presets), and an optional extension with 20 health collectors — indexer drift, cron heartbeat, queue backlog, OpenSearch state, stuck `pending_payment` orders. Catches the silent failures that still return HTTP 200. Part of the [Byte8 platform](https://byte8.io/products) alongside Orbit, Horizon and Cargoman.
+- **[QuatroChat](https://quatrochat.com/integrations/magento)** ☁️ — Magento online chat software: widget script, no extension. Answers from store pages and Google Shopping feed cards. Live chat is free; AI is €19/month.
 
 ## 📚 Reading & Resources
 
